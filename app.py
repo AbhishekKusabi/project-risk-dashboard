@@ -119,7 +119,7 @@ for _k, _v in _DEFAULTS.items():
 
 # ── SIDEBAR ───────────────────────────────────────────────────────────────────
 st.sidebar.title("⚠️ Early-Warning System")
-st.sidebar.caption("EM-293 Independent Study · Tufts University")
+st.sidebar.caption("Independent Study · Tufts University")
 st.sidebar.markdown("---")
 
 # --- Project source ---
@@ -128,7 +128,7 @@ uploaded_csv = st.sidebar.file_uploader(
     help="Upload your own project to analyze. Leave empty to use the sample projects.")
 st.sidebar.download_button(
     "⬇ Download CSV template", CSV_TEMPLATE,
-    "em293_template.csv", "text/csv", use_container_width=True)
+    "project_template.csv", "text/csv", use_container_width=True)
 st.sidebar.markdown("---")
 
 UPLOAD_MODE = uploaded_csv is not None
