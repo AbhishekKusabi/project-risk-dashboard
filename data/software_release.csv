@@ -1,0 +1,21 @@
+task_id,name,duration,predecessors,is_milestone
+T01,Project kickoff,0,,True
+T02,Gather requirements,5,T01,False
+T03,Write product spec,4,T02,False
+T04,UX wireframes,5,T03,False
+T05,System architecture design,4,T03,False
+T06,Final UI design,4,T04,False
+T07,Database schema,3,T05,False
+T08,Backend API development,10,T07,False
+T09,Frontend development,10,T11,False
+T10,Frontend-backend integration,4,T08;T09,False
+T11,Design complete,0,T05;T06,True
+T12,Test plan,3,T03,False
+T13,Test environment setup,3,T07,False
+T14,System testing,6,T10;T12;T13,False
+T15,Bug fixing,4,T14,False
+T16,User documentation,5,T06,False
+T17,User acceptance testing,4,T15;T16,False
+T18,Go/No-Go decision,0,T17,True
+T19,Production deployment,2,T18,False
+T20,Release complete,0,T19,True

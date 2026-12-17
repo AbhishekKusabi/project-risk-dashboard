@@ -1,0 +1,6 @@
+task_id,name,duration,predecessors,is_milestone
+S,Start,0,,True
+P,Task P,3,S,False
+Q,Task Q,3,S,False
+R,Task R,2,P;Q,False
+M,Finish,0,R,True

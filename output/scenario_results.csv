@@ -1,0 +1,10 @@
+scenario,title,expected_tasks,detected,false_alerts,rules_exact,expected_slip,forecast_slip,milestone_ok,pass
+S1,Everything on track (software),0,0,0,0/0,0,0,True,True
+S2,Everything on track (office),0,0,0,0/0,0,0,True,True
+S3,"Non-critical task 1 day late, within float",1,1,0,1/1,0,0,True,True
+S4,Critical task 2 days late,1,1,0,1/1,2,2,True,True
+S5,Late furniture order blocks delivery,2,2,0,2/2,0,0,True,True
+S6,"Progress behind plan, team still says on time",1,1,0,1/1,0,0,True,True
+S7,Non-critical task hasn't started (late start),1,1,0,1/1,0,0,True,True
+S8,Several delays at once,3,3,0,3/3,3,3,True,True
+S9,Permit approval 3 days late (critical),1,1,0,1/1,3,3,True,True

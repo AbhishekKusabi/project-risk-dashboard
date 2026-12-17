@@ -1,0 +1,4 @@
+metric,target,result,met
+Delay detection,>= 90%,100%,True
+False-alert rate,<= 15%,0%,True
+Milestone forecast within 1 day,all scenarios,9/9,True

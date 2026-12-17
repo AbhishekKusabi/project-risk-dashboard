@@ -1,0 +1,6 @@
+task_id,ES,EF,LS,LF,TF,critical
+S,0,0,0,0,0,True
+P,0,3,0,3,0,True
+Q,0,3,0,3,0,True
+R,3,5,3,5,0,True
+M,5,5,5,5,0,True

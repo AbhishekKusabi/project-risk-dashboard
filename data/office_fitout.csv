@@ -1,0 +1,19 @@
+task_id,name,duration,predecessors,is_milestone
+F01,Contract signed,0,,True
+F02,Site survey,3,F01,False
+F03,Space planning and layout,5,F02,False
+F04,Design approval,0,F03,True
+F05,Permit application and approval,8,F04,False
+F06,Order furniture,2,F04,False
+F07,Furniture delivery (lead time),15,F06,False
+F08,Demolition,4,F05,False
+F09,Electrical rough-in,5,F08,False
+F10,HVAC modifications,6,F08,False
+F11,Partition walls,5,F09,False
+F12,IT cabling,4,F11,False
+F13,Painting and finishes,5,F10;F11,False
+F14,Flooring,4,F13,False
+F15,Furniture installation,3,F07;F14,False
+F16,IT equipment setup,3,F12;F15,False
+F17,Final inspection,2,F16,False
+F18,Move-in ready,0,F17,True
